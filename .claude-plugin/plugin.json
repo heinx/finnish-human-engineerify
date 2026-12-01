@@ -1,0 +1,16 @@
+{
+  "name": "finnish-human-engineerify",
+  "description": "Cleans up a project that agentic development has over-built: fewer layers, no dead code, a short honest README, and agent instructions that keep it that way.",
+  "author": {
+    "name": "heinx"
+  },
+  "repository": "https://github.com/heinx/finnish-human-engineerify",
+  "keywords": [
+    "cleanup",
+    "simplify",
+    "refactoring",
+    "documentation",
+    "agent-instructions"
+  ],
+  "license": "MIT"
+}

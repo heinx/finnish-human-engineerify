@@ -1,0 +1,12 @@
+{
+  "name": "heinx",
+  "description": "Skills by heinx.",
+  "owner": { "name": "heinx" },
+  "plugins": [
+    {
+      "name": "finnish-human-engineerify",
+      "source": "./",
+      "description": "Cleans up a project that agentic development has over-built."
+    }
+  ]
+}
